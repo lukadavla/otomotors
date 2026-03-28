@@ -1,0 +1,16 @@
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Backend
+otomotors-backend/target/
+
+# Frontend
+otomotors-frontend/node_modules/
+otomotors-frontend/build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

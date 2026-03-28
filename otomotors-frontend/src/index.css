@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-deep: #0a0512;
+  --bg-mid: #12081f;
+  --text: #f4edff;
+  --text-soft: #e8def9;
+  --muted: #b9a3d9;
+  --faint: #8b74ad;
+  --violet-soft: #c4b5fd;
+
+  --accent: #a855f7;
+  --accent-bright: #d8b4fe;
+  --accent-deep: #7c3aed;
+  --accent-dim: rgba(168, 85, 247, 0.12);
+  --accent-glow: rgba(168, 85, 247, 0.28);
+
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-2: rgba(255, 255, 255, 0.055);
+  --stroke: rgba(196, 181, 253, 0.14);
+  --stroke-inner: rgba(196, 181, 253, 0.09);
+  --input-bg: rgba(8, 4, 16, 0.5);
+
+  --radius: 18px;
+  --shell-max: min(96vw, 88rem);
+  --shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg-deep);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(124, 58, 237, 0.35), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(168, 85, 247, 0.08), transparent),
+    linear-gradient(165deg, var(--bg-deep) 0%, var(--bg-mid) 45%, #0d0618 100%);
+  background-attachment: fixed;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(196, 181, 253, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(196, 181, 253, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: var(--font-mono);
+}
